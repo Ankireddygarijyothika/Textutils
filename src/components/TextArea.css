@@ -1,0 +1,14 @@
+#one{
+    width: 90vw;
+} 
+.container-text{
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+    align-items: flex-start;
+}
+.btncontainer{
+    display: flex;
+    gap: 10px;
+}
